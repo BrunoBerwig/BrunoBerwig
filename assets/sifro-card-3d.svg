@@ -75,23 +75,19 @@
 
     <!-- Right 3D Tilted Floating Dashboard Cards -->
     <g transform="translate(565, 36)">
-      <!-- Back Shadow Layer (3D depth) -->
       <g transform="translate(18, 18) skewY(-4)">
         <rect x="0" y="0" width="370" height="210" rx="16" fill="#06030d" opacity="0.7"/>
       </g>
 
-      <!-- Main Floating 3D Card -->
       <g class="float1">
         <g transform="skewY(-4)">
           <rect x="0" y="12" width="370" height="210" rx="16" fill="url(#glass)" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2"/>
-          <!-- Window Header -->
           <circle cx="22" cy="32" r="4.5" fill="#ff5f56"/>
           <circle cx="38" cy="32" r="4.5" fill="#ffbd2e"/>
           <circle cx="54" cy="32" r="4.5" fill="#27c93f"/>
           <text x="74" y="36" class="kpiLabel">PAINEL DA FROTA · MULTI-TENANT</text>
           <line x1="16" y1="48" x2="354" y2="48" stroke="#a855f7" stroke-opacity="0.28"/>
 
-          <!-- Mini KPI Cards -->
           <rect x="18" y="62" width="104" height="62" rx="10" fill="#130a28" stroke="#a855f7" stroke-opacity="0.38"/>
           <text x="28" y="82" class="kpiLabel">DISPONÍVEIS</text>
           <text x="28" y="110" class="kpiVal">24</text>
@@ -104,7 +100,6 @@
           <text x="256" y="82" class="kpiLabel">PORTARIA</text>
           <text x="256" y="110" class="kpiVal">100%</text>
 
-          <!-- Status Bar -->
           <rect x="18" y="138" width="334" height="66" rx="10" fill="#0f0720" stroke="#a855f7" stroke-opacity="0.3"/>
           <circle class="blink" cx="34" cy="160" r="4" fill="#c084fc"/>
           <text x="46" y="164" class="tag">QR Code · Saída Rápida &amp; Troca de Direção</text>
@@ -113,14 +108,12 @@
         </g>
       </g>
 
-      <!-- Floating Badge Overlay (Extra 3D layer) -->
-      <g class="float2" transform="translate(230, -2)">
-        <rect x="0" y="0" width="152" height="32" rx="10" fill="#261350" stroke="#d8b4fe" stroke-opacity="0.7"/>
-        <text x="14" y="20" class="tag">🔒 RBAC + Offline Sync</text>
+      <g class="float2" transform="translate(234, -2)">
+        <rect x="0" y="0" width="144" height="32" rx="10" fill="#261350" stroke="#d8b4fe" stroke-opacity="0.7"/>
+        <text x="15" y="20" class="tag">RBAC + Offline Sync</text>
       </g>
     </g>
 
-    <!-- Outer Border -->
     <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="19.5" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.5"/>
   </g>
 </svg>
