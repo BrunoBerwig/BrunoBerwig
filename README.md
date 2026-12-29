@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-3d.svg" width="100%" alt="Bruno Berwig — Desenvolvedor Full Stack" />
+  <img src="./assets/hero-3d.svg?v=2" width="100%" alt="Bruno Berwig — Desenvolvedor Full Stack" />
 </div>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <div align="center">
   <a href="https://sifro.brunoberwig.com.br" target="_blank">
-    <img src="./assets/sifro-card-3d.svg" width="100%" alt="SIFRO — Sistema Integrado de Frotas" />
+    <img src="./assets/sifro-card-3d.svg?v=2" width="100%" alt="SIFRO — Sistema Integrado de Frotas" />
   </a>
 </div>
 
