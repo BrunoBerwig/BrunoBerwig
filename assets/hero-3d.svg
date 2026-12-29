@@ -1,0 +1,120 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06110d"/>
+      <stop offset="55%" stop-color="#0c241c"/>
+      <stop offset="100%" stop-color="#091a14"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.22" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#2ea072" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2ea072" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#1e7a56" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1e7a56" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58e6a8"/>
+      <stop offset="100%" stop-color="#1e7a56"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c6e4d"/>
+      <stop offset="100%" stop-color="#0c2d21"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#144f38"/>
+      <stop offset="100%" stop-color="#081d15"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7ef7c2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1000" height="260" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font: 800 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f2fbf7; letter-spacing: -0.5px; }
+    .sub { font: 500 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #9ad8bd; }
+    .pill { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #c8f5e1; letter-spacing: 0.4px; }
+    .cube-a { animation: floatA 5.5s ease-in-out infinite; }
+    .cube-b { animation: floatB 6.8s ease-in-out infinite; }
+    .cube-c { animation: floatC 4.8s ease-in-out infinite; }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .sweep { animation: sweepMove 6s linear infinite; }
+    @keyframes floatA { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    @keyframes floatB { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(9px); } }
+    @keyframes floatC { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes sweepMove { 0% { transform: translateX(-350px); } 100% { transform: translateX(1350px); } }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <rect width="1000" height="260" fill="url(#glow1)"/>
+    <rect width="1000" height="260" fill="url(#glow2)"/>
+
+    <!-- 3D Perspective Grid Floor -->
+    <g stroke="#2ea072" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="205" x2="1000" y2="205"/>
+      <line x1="0" y1="225" x2="1000" y2="225"/>
+      <line x1="0" y1="248" x2="1000" y2="248"/>
+      <line x1="500" y1="150" x2="40" y2="260"/>
+      <line x1="500" y1="150" x2="220" y2="260"/>
+      <line x1="500" y1="150" x2="380" y2="260"/>
+      <line x1="500" y1="150" x2="500" y2="260"/>
+      <line x1="500" y1="150" x2="620" y2="260"/>
+      <line x1="500" y1="150" x2="780" y2="260"/>
+      <line x1="500" y1="150" x2="960" y2="260"/>
+    </g>
+
+    <!-- Animated Light Sweep -->
+    <polygon class="sweep" points="0,0 180,0 90,260 -90,260" fill="url(#shimmer)"/>
+
+    <!-- Left Content -->
+    <g transform="translate(56, 54)">
+      <rect x="0" y="0" width="256" height="28" rx="14" fill="#133a2b" stroke="#2ea072" stroke-opacity="0.5"/>
+      <circle class="pulse" cx="16" cy="14" r="4.5" fill="#46e39c"/>
+      <text x="30" y="18.5" class="pill">FULL STACK · VARGEM GRANDE/SC</text>
+
+      <text x="0" y="84" class="title">Bruno Berwig</text>
+      <text x="0" y="116" class="sub">Desenvolvedor Full Stack · SaaS Multi-Tenant, Node.js &amp; PostgreSQL</text>
+
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="128" height="30" rx="8" fill="#103225" stroke="#2ea072" stroke-opacity="0.4"/>
+        <text x="16" y="19.5" class="pill">⚡ Node.js &amp; JS</text>
+        <rect x="138" y="0" width="132" height="30" rx="8" fill="#103225" stroke="#2ea072" stroke-opacity="0.4"/>
+        <text x="154" y="19.5" class="pill">🗄️ PostgreSQL</text>
+        <rect x="280" y="0" width="132" height="30" rx="8" fill="#103225" stroke="#2ea072" stroke-opacity="0.4"/>
+        <text x="296" y="19.5" class="pill">📱 PWA &amp; Android</text>
+      </g>
+    </g>
+
+    <!-- Right 3D Isometric Floating Cubes -->
+    <g transform="translate(780, 118)">
+      <!-- Main Center Cube -->
+      <g class="cube-a">
+        <polygon points="0,-56 54,-26 0,4 -54,-26" fill="url(#cubeTop)" stroke="#7ef7c2" stroke-opacity="0.45"/>
+        <polygon points="-54,-26 0,4 0,64 -54,34" fill="url(#cubeLeft)" stroke="#2ea072" stroke-opacity="0.35"/>
+        <polygon points="54,-26 0,4 0,64 54,34" fill="url(#cubeRight)" stroke="#2ea072" stroke-opacity="0.25"/>
+      </g>
+      <!-- Upper-Right Small Cube -->
+      <g class="cube-b" transform="translate(86, -42)">
+        <polygon points="0,-24 23,-11 0,2 -23,-11" fill="url(#cubeTop)" opacity="0.9"/>
+        <polygon points="-23,-11 0,2 0,28 -23,15" fill="url(#cubeLeft)" opacity="0.9"/>
+        <polygon points="23,-11 0,2 0,28 23,15" fill="url(#cubeRight)" opacity="0.9"/>
+      </g>
+      <!-- Lower-Left Small Cube -->
+      <g class="cube-c" transform="translate(-88, 38)">
+        <polygon points="0,-20 19,-9 0,2 -19,-9" fill="url(#cubeTop)" opacity="0.85"/>
+        <polygon points="-19,-9 0,2 0,24 -19,13" fill="url(#cubeLeft)" opacity="0.85"/>
+        <polygon points="19,-9 0,2 0,24 19,13" fill="url(#cubeRight)" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Outer Glass Border -->
+    <rect x="0.75" y="0.75" width="998.5" height="258.5" rx="19.5" stroke="#2ea072" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+</svg>
