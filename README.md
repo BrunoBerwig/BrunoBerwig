@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="mailto:contato@brunoberwig.com.br">
-    <img src="https://img.shields.io/badge/Email-contato%40brunoberwig.com.br-1e7a56?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-contato%40brunoberwig.com.br-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://sifro.brunoberwig.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/SIFRO-Em%20Produção-0f2e24?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SIFRO" />
+    <img src="https://img.shields.io/badge/SIFRO-Em%20Produção-5b21b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SIFRO" />
   </a>
-  <img src="https://img.shields.io/badge/Vargem%20Grande%20%E2%80%A2%20SC-Brasil-2ea072?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização" />
+  <img src="https://img.shields.io/badge/Vargem%20Grande%20%E2%80%A2%20SC-Brasil-9333ea?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização" />
 </p>
 
 ---
@@ -56,6 +56,6 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BrunoBerwig&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071410&title_color=46e39c&icon_color=2ea072&text_color=d7f9ea" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoBerwig&layout=compact&theme=tokyonight&hide_border=true&bg_color=071410&title_color=46e39c&text_color=d7f9ea" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BrunoBerwig&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0714&title_color=c084fc&icon_color=a855f7&text_color=ede9fe" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoBerwig&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0714&title_color=c084fc&text_color=ede9fe" alt="Top Languages" />
 </div>
