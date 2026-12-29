@@ -1,34 +1,35 @@
 <svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0a0614"/>
-      <stop offset="55%" stop-color="#180e30"/>
-      <stop offset="100%" stop-color="#100921"/>
+      <stop offset="0%" stop-color="#090512"/>
+      <stop offset="55%" stop-color="#160c2d"/>
+      <stop offset="100%" stop-color="#0d071b"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.22" cy="0.3" r="0.55">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.36"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    <radialGradient id="glowLeft" cx="0.2" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.82" cy="0.5" r="0.45">
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.42"/>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f3e8ff" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#c084fc" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#d8b4fe"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.05"/>
+      <stop offset="45%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#d8b4fe" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.08"/>
     </linearGradient>
-    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#6d28d9"/>
-      <stop offset="100%" stop-color="#241046"/>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.05"/>
     </linearGradient>
-    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#4c1d95"/>
-      <stop offset="100%" stop-color="#16092c"/>
-    </linearGradient>
-    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5b21b6" stop-opacity="0.15"/>
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="1000" height="260" rx="20"/>
@@ -36,42 +37,40 @@
   </defs>
 
   <style>
-    .title { font: 800 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f7f4ff; letter-spacing: -0.5px; }
-    .sub { font: 500 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbb5f8; }
+    .title { font: 800 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8f5ff; letter-spacing: -0.6px; }
+    .sub { font: 500 16.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbb5f8; }
     .pill { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #ede9fe; letter-spacing: 0.4px; }
-    .cube-a { animation: floatA 5.5s ease-in-out infinite; }
-    .cube-b { animation: floatB 6.8s ease-in-out infinite; }
-    .cube-c { animation: floatC 4.8s ease-in-out infinite; }
     .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
-    .sweep { animation: sweepMove 6s linear infinite; }
-    @keyframes floatA { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
-    @keyframes floatB { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(9px); } }
-    @keyframes floatC { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    .waveA { animation: waveDriftA 7s ease-in-out infinite; }
+    .waveB { animation: waveDriftB 9s ease-in-out infinite; }
+    .orbitWrap { animation: floatOrbit 5.5s ease-in-out infinite; }
+    .spin1 { transform-origin: 0px 0px; animation: spinCW 14s linear infinite; }
+    .spin2 { transform-origin: 0px 0px; animation: spinCCW 18s linear infinite; }
+    .spin3 { transform-origin: 0px 0px; animation: spinCW 22s linear infinite; }
     @keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes sweepMove { 0% { transform: translateX(-350px); } 100% { transform: translateX(1350px); } }
+    @keyframes waveDriftA { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    @keyframes waveDriftB { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }
+    @keyframes floatOrbit { 0%,100% { transform: translate(790px, 130px); } 50% { transform: translate(790px, 122px); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
   </style>
 
   <g clip-path="url(#cardClip)">
     <rect width="1000" height="260" fill="url(#bg)"/>
-    <rect width="1000" height="260" fill="url(#glow1)"/>
-    <rect width="1000" height="260" fill="url(#glow2)"/>
+    <rect width="1000" height="260" fill="url(#glowLeft)"/>
 
-    <!-- 3D Perspective Grid Floor -->
-    <g stroke="#a855f7" stroke-opacity="0.18" stroke-width="1">
-      <line x1="0" y1="205" x2="1000" y2="205"/>
-      <line x1="0" y1="225" x2="1000" y2="225"/>
-      <line x1="0" y1="248" x2="1000" y2="248"/>
-      <line x1="500" y1="150" x2="40" y2="260"/>
-      <line x1="500" y1="150" x2="220" y2="260"/>
-      <line x1="500" y1="150" x2="380" y2="260"/>
-      <line x1="500" y1="150" x2="500" y2="260"/>
-      <line x1="500" y1="150" x2="620" y2="260"/>
-      <line x1="500" y1="150" x2="780" y2="260"/>
-      <line x1="500" y1="150" x2="960" y2="260"/>
+    <!-- Mesh Wave Background -->
+    <g class="waveA" fill="none" stroke-width="1.2">
+      <path d="M-40 190 Q 160 130, 360 185 T 760 175 T 1060 155" stroke="url(#wave1)"/>
+      <path d="M-40 205 Q 170 148, 370 198 T 770 190 T 1060 170" stroke="url(#wave1)" opacity="0.75"/>
+      <path d="M-40 220 Q 180 166, 380 212 T 780 206 T 1060 186" stroke="url(#wave1)" opacity="0.55"/>
+      <path d="M-40 235 Q 190 184, 390 226 T 790 220 T 1060 202" stroke="url(#wave1)" opacity="0.35"/>
     </g>
-
-    <!-- Animated Light Sweep -->
-    <polygon class="sweep" points="0,0 180,0 90,260 -90,260" fill="url(#shimmer)"/>
+    <g class="waveB" fill="none" stroke-width="1.1">
+      <path d="M-40 165 Q 200 220, 440 165 T 880 175 T 1060 140" stroke="url(#wave2)"/>
+      <path d="M-40 180 Q 210 235, 450 180 T 890 190 T 1060 155" stroke="url(#wave2)" opacity="0.7"/>
+      <path d="M-40 195 Q 220 248, 460 195 T 900 205 T 1060 170" stroke="url(#wave2)" opacity="0.45"/>
+    </g>
 
     <!-- Left Content -->
     <g transform="translate(56, 54)">
@@ -83,35 +82,48 @@
       <text x="0" y="116" class="sub">Desenvolvedor Full Stack · SaaS Multi-Tenant, Node.js &amp; PostgreSQL</text>
 
       <g transform="translate(0, 140)">
-        <rect x="0" y="0" width="128" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
-        <text x="16" y="19.5" class="pill">⚡ Node.js &amp; JS</text>
-        <rect x="138" y="0" width="132" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
-        <text x="154" y="19.5" class="pill">🗄️ PostgreSQL</text>
-        <rect x="280" y="0" width="132" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
-        <text x="296" y="19.5" class="pill">📱 PWA &amp; Android</text>
+        <rect x="0" y="0" width="114" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
+        <text x="16" y="19.5" class="pill">Node.js &amp; JS</text>
+        <rect x="124" y="0" width="108" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
+        <text x="140" y="19.5" class="pill">PostgreSQL</text>
+        <rect x="242" y="0" width="122" height="30" rx="8" fill="#1d0f3b" stroke="#a855f7" stroke-opacity="0.45"/>
+        <text x="258" y="19.5" class="pill">PWA &amp; Android</text>
       </g>
     </g>
 
-    <!-- Right 3D Isometric Floating Cubes -->
-    <g transform="translate(780, 118)">
-      <!-- Main Center Cube -->
-      <g class="cube-a">
-        <polygon points="0,-56 54,-26 0,4 -54,-26" fill="url(#cubeTop)" stroke="#e9d5ff" stroke-opacity="0.5"/>
-        <polygon points="-54,-26 0,4 0,64 -54,34" fill="url(#cubeLeft)" stroke="#a855f7" stroke-opacity="0.4"/>
-        <polygon points="54,-26 0,4 0,64 54,34" fill="url(#cubeRight)" stroke="#a855f7" stroke-opacity="0.28"/>
+    <!-- Right 3D Amethyst Orbit -->
+    <g class="orbitWrap" transform="translate(790, 130)">
+      <!-- Ambient Core Glow -->
+      <circle cx="0" cy="0" r="76" fill="url(#coreGlow)" opacity="0.55"/>
+
+      <!-- Orbit Ring 1 (Tilted 3D) -->
+      <g transform="rotate(-24) scale(1, 0.42)">
+        <g class="spin1">
+          <circle cx="0" cy="0" r="92" stroke="url(#ringGrad)" stroke-width="2" fill="none"/>
+          <circle cx="92" cy="0" r="6" fill="#f3e8ff"/>
+          <circle cx="-92" cy="0" r="4" fill="#c084fc"/>
+        </g>
       </g>
-      <!-- Upper-Right Small Cube -->
-      <g class="cube-b" transform="translate(86, -42)">
-        <polygon points="0,-24 23,-11 0,2 -23,-11" fill="url(#cubeTop)" opacity="0.9"/>
-        <polygon points="-23,-11 0,2 0,28 -23,15" fill="url(#cubeLeft)" opacity="0.9"/>
-        <polygon points="23,-11 0,2 0,28 23,15" fill="url(#cubeRight)" opacity="0.9"/>
+
+      <!-- Orbit Ring 2 (Counter-Tilted 3D) -->
+      <g transform="rotate(32) scale(1, 0.46)">
+        <g class="spin2">
+          <circle cx="0" cy="0" r="78" stroke="url(#ringGrad)" stroke-width="1.8" stroke-dasharray="6 5" fill="none"/>
+          <circle cx="0" cy="-78" r="5.5" fill="#d8b4fe"/>
+        </g>
       </g>
-      <!-- Lower-Left Small Cube -->
-      <g class="cube-c" transform="translate(-88, 38)">
-        <polygon points="0,-20 19,-9 0,2 -19,-9" fill="url(#cubeTop)" opacity="0.85"/>
-        <polygon points="-19,-9 0,2 0,24 -19,13" fill="url(#cubeLeft)" opacity="0.85"/>
-        <polygon points="19,-9 0,2 0,24 19,13" fill="url(#cubeRight)" opacity="0.85"/>
+
+      <!-- Orbit Ring 3 (Vertical-ish 3D) -->
+      <g transform="rotate(82) scale(1, 0.36)">
+        <g class="spin3">
+          <circle cx="0" cy="0" r="84" stroke="url(#ringGrad)" stroke-width="1.4" fill="none" opacity="0.8"/>
+          <circle cx="84" cy="0" r="4.5" fill="#a855f7"/>
+        </g>
       </g>
+
+      <!-- Luminous Core Sphere -->
+      <circle cx="0" cy="0" r="22" fill="url(#coreGlow)"/>
+      <circle cx="0" cy="0" r="10" fill="#faf5ff" opacity="0.95"/>
     </g>
 
     <!-- Outer Glass Border -->
