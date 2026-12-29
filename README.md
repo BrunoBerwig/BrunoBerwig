@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-3d.svg?v=2" width="100%" alt="Bruno Berwig — Desenvolvedor Full Stack" />
+  <img src="./assets/hero-3d.svg?v=3" width="100%" alt="Bruno Berwig — Desenvolvedor Full Stack" />
 </div>
 
 <p align="center">
@@ -14,11 +14,11 @@
 
 ---
 
-### 🚀 Projeto Principal em Destaque
+### Projeto Principal em Destaque
 
 <div align="center">
   <a href="https://sifro.brunoberwig.com.br" target="_blank">
-    <img src="./assets/sifro-card-3d.svg?v=2" width="100%" alt="SIFRO — Sistema Integrado de Frotas" />
+    <img src="./assets/sifro-card-3d.svg?v=3" width="100%" alt="SIFRO — Sistema Integrado de Frotas" />
   </a>
 </div>
 
@@ -41,21 +41,20 @@
 
 ---
 
-### ⭐ Outros Projetos Públicos
+### Outros Projetos Públicos
 
 | Projeto | Descrição | Acesso |
 | :--- | :--- | :--- |
-| **🤖 Orientador de Carreira com IA** | Aplicação web interativa que auxilia na orientação profissional e trilhas de carreira com apoio de IA. | [Repositório](https://github.com/BrunoBerwig/Orientador-de-Carreira-com-IA) · [Demo ao vivo](https://brunoberwig.github.io/Orientador-de-Carreira-com-IA/) |
-| **🍔 Gerenciador de Pedidos** | Sistema web para controle e gerenciamento de pedidos estilo delivery. | [Repositório](https://github.com/BrunoBerwig/Sistema-gerenciador-de-pedidos-ifood) |
-| **📦 Gestão de Estoque** | Interface web para controle de produtos, entradas, saídas e organização de estoque. | [Repositório](https://github.com/BrunoBerwig/gestaoestoque) |
-| **📅 Agenda Online** | Aplicação web responsiva para organização de compromissos e agendamentos. | [Repositório](https://github.com/BrunoBerwig/Agenda-online) · [Demo ao vivo](https://brunoberwig.github.io/Agenda-online/) |
-| **🎬 Catálogo de Filmes** | Catálogo interativo de filmes desenvolvido em JavaScript. | [Repositório](https://github.com/BrunoBerwig/catalogofilmes) |
+| **Orientador de Carreira com IA** | Aplicação web interativa que auxilia na orientação profissional e trilhas de carreira com apoio de IA. | [Repositório](https://github.com/BrunoBerwig/Orientador-de-Carreira-com-IA) · [Demo ao vivo](https://brunoberwig.github.io/Orientador-de-Carreira-com-IA/) |
+| **Gerenciador de Pedidos** | Sistema web para controle e gerenciamento de pedidos estilo delivery. | [Repositório](https://github.com/BrunoBerwig/Sistema-gerenciador-de-pedidos-ifood) |
+| **Gestão de Estoque** | Interface web para controle de produtos, entradas, saídas e organização de estoque. | [Repositório](https://github.com/BrunoBerwig/gestaoestoque) |
+| **Agenda Online** | Aplicação web responsiva para organização de compromissos e agendamentos. | [Repositório](https://github.com/BrunoBerwig/Agenda-online) · [Demo ao vivo](https://brunoberwig.github.io/Agenda-online/) |
+| **Catálogo de Filmes** | Catálogo interativo de filmes desenvolvido em JavaScript. | [Repositório](https://github.com/BrunoBerwig/catalogofilmes) |
 
 ---
 
-### 📊 Estatísticas no GitHub
+### Estatísticas
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BrunoBerwig&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0714&title_color=c084fc&icon_color=a855f7&text_color=ede9fe" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoBerwig&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0714&title_color=c084fc&text_color=ede9fe" alt="Top Languages" />
+  <img src="./assets/stats-amethyst.svg?v=1" width="100%" alt="Estatísticas GitHub — Bruno Berwig" />
 </div>
